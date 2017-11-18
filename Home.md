@@ -19,3 +19,8 @@ Se tomaron una serie de decisiones tras las primeras semanas de trabajo online:
 
 ## Reunión del 18 de noviembre (Intermediae)
 ### Asistentes: María Ballesteros, Jose Molina y Bea Ponte
+Se centran en los apartados técnicos para hacer la visualización de las calles:
+* Cruzan el dataset de calles de un distrito terminado con el dataset "Callejero: ejes de viario", que incluye la representación geométrica de las calles. 
+* Discuten sobre software y formas de representar los mapas. Se intentará hacer un mapa interactivo, pero si no hay recursos suficientes, se harán mapas estáticos.
+* Deciden fecha tope (sábado 25/11) para haber terminado de clasificar todas las calles de distritos y probado formas de visualización y elegir la definitiva.
+ 
